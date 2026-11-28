@@ -1,0 +1,1 @@
+//Type 1 Function (No parameter and No Return Type)

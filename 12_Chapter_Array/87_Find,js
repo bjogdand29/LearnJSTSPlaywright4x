@@ -1,0 +1,16 @@
+//find function in Array    
+let nums = [10, 20, 25, 30, 45];
+let result = nums.find(temp =>temp > 20); 
+console.log(result); // 30, because 30 is the first element greater than 20         
+
+//Find index function in Array
+let index = nums.findIndex(temp =>temp > 20); 
+console.log(index); // 2, because 25 is the first element greater than 20 and its index is 2
+
+//Find Last index function in Array
+let lastIndex = nums.findLastIndex(temp =>temp > 20); 
+console.log(lastIndex); // 4, because 45 is the last element greater than 20 and its index is 4     
+
+//Find Last function in Array
+let lastResult = nums.findLast(temp =>temp > 20); 
+console.log(lastResult); // 45, because 45 is the last element greater than 20  
